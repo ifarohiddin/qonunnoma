@@ -1,0 +1,528 @@
+{
+ "result": {
+  "id": "q001",
+  "status": "ok",
+  "answer": "Chakana oldi-sotdi shartnomasiga ko'ra, tadbirkorlik bilan shug'ullanayotgan sotuvchi sotib oluvchiga shaxsiy yoki ro'zg'orga oid, tadbirkorlik bilan bog'liq bo'lmagan maqsadlarda ishlatiladigan tovarni topshirishni o'z zimmasiga oladi [1]. Bu shartnoma ommaviy hisoblanadi [1]. Oldi-sotdi shartnomasining umumiy shartlari esa tovar sotuvchidan sotib oluvchiga topshiriladi, sotib oluvchi uning haqini to'laydi, degan asosga tayanadi, va bu haqda Fuqarolik kodeksining 29-bobi, 424–432-moddalarida yozilgan [8][5].",
+  "answer_language": "uz-Latn",
+  "no_answer": false,
+  "confidence": 0.92,
+  "citations": [
+   {
+    "ref": 1,
+    "doc_id": "lex:-180552",
+    "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+    "doc_type": "kodeks",
+    "url": "https://lex.uz/uz/docs/-180552",
+    "article": "425-modda",
+    "part": "1-qism",
+    "edition_date": "2026-06-29",
+    "edition_date_source": "lex.uz",
+    "doc_status": "amalda",
+    "chunk_id": "lex:-180552#art-425#749754fa",
+    "quote": "Chakana oldi-sotdi shartnomasiga muvofiq tadbirkorlik faoliyati bilan shugʻullanayotgan sotuvchi sotib oluvchiga shaxsiy maqsadlarda, roʻzgʻorda yoki tadbirkorlik faoliyati bilan bogʻliq boʻlmagan boshqa maqsadlarda foydalaniladigan tovarni topshirish majburiyatini oladi."
+   },
+   {
+    "ref": 5,
+    "doc_id": "lex:-180552",
+    "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+    "doc_type": "kodeks",
+    "url": "https://lex.uz/uz/docs/-180552",
+    "article": "432-modda",
+    "part": "1-qism",
+    "edition_date": "2026-06-29",
+    "edition_date_source": "lex.uz",
+    "doc_status": "amalda",
+    "chunk_id": "lex:-180552#art-432#1566b23b",
+    "quote": "Agar qonunchilikda boshqacha tartib nazarda tutilgan boʻlmasa yoki u majburiyatning mohiyatidan kelib chiqmasa, sotib oluvchi tovar haqini chakana oldi-sotdi shartnomasi tuzilgan paytda sotuvchi tomonidan eʼlon qilingan bahoda toʻlashi lozim."
+   },
+   {
+    "ref": 8,
+    "doc_id": "lex:-180552",
+    "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+    "doc_type": "kodeks",
+    "url": "https://lex.uz/uz/docs/-180552",
+    "article": "424-modda",
+    "part": "1-qism",
+    "edition_date": "2026-06-29",
+    "edition_date_source": "lex.uz",
+    "doc_status": "amalda",
+    "chunk_id": "lex:-180552#art-424#6dc8b0d7",
+    "quote": "Oldi-sotdi shartnomasida sotuvchining sotib oluvchiga topshirilgan tovarga mulk huquqi tovar haqi toʻlangunga yoki boshqa holatlar yuz bergunga qadar saqlanishi nazarda tutilgan hollarda, agar qonun yoki shartnomada boshqacha tartib nazarda tutilgan boʻlmasa yoki u tovarning vazifasidan va uning xususiyatlaridan kelib chiqmasa, sotib oluvchi mulk huquqi oʻziga oʻtguncha tovarni oʻzgaga berishga yo"
+   }
+  ],
+  "contexts": [
+   {
+    "rank": 1,
+    "chunk_id": "lex:-180552#art-425#749754fa",
+    "doc_id": "lex:-180552",
+    "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+    "url": "https://lex.uz/uz/docs/-180552",
+    "article": "425-modda",
+    "text": "29-bob. Oldi-sotdi\n425-modda. Chakana oldi-sotdi shartnomasi\nChakana oldi-sotdi shartnomasiga muvofiq tadbirkorlik faoliyati bilan shugʻullanayotgan sotuvchi sotib oluvchiga shaxsiy maqsadlarda, roʻzgʻorda yoki tadbirkorlik faoliyati bilan bogʻliq boʻlmagan boshqa maqsadlarda foydalaniladigan tovarn …",
+    "retrieval_score": 1.0,
+    "rerank_score": 0.7288,
+    "used_in_answer": true
+   },
+   {
+    "rank": 2,
+    "chunk_id": "lex:-180552#art-428#9f59e68d",
+    "doc_id": "lex:-180552",
+    "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+    "url": "https://lex.uz/uz/docs/-180552",
+    "article": "428-modda",
+    "text": "29-bob. Oldi-sotdi\n428-modda. Tovarning sotib oluvchi tomonidan belgilangan muddatda qabul qilinishi sharti bilan sotish\nTaraflar sotib oluvchi tovarni shartnomada belgilangan muddatda qabul qilib olishi sharti bilan chakana oldi-sotdi shartnomasi tuzishlari mumkin, bu muddat mobaynida tovar boshqa  …",
+    "retrieval_score": 0.9856,
+    "rerank_score": 0.6538,
+    "used_in_answer": false
+   },
+   {
+    "rank": 3,
+    "chunk_id": "lex:-180552#art-431#fbff0ff7",
+    "doc_id": "lex:-180552",
+    "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+    "url": "https://lex.uz/uz/docs/-180552",
+    "article": "431-modda",
+    "text": "29-bob. Oldi-sotdi\n431-modda. Tovarni sotib oluvchiga yetkazib berish sharti bilan sotish\nChakana oldi-sotdi shartnomasi tovarni sotib oluvchiga yetkazib berish sharti bilan tuzilgan hollarda sotuvchi shartnomada belgilangan muddatda tovarni sotib oluvchi koʻrsatgan joyga, agar sotib oluvchi tovarni …",
+    "retrieval_score": 0.9717,
+    "rerank_score": 0.6532,
+    "used_in_answer": false
+   }
+  ],
+  "debug": {
+   "rewritten_query": "Oldi-sotdi shartnomasi va chakana oldi-sotdi shartnomasi nima?",
+   "queries": [
+    "Oldi-sotdi shartnomasi va chakana oldi-sotdi shartnomasi nima?"
+   ],
+   "retrieved_total": 46,
+   "raw_answer": null,
+   "as_of_date_applied": false,
+   "deterministic": true,
+   "seed": null,
+   "cache": [],
+   "rewrite_ms": 2090,
+   "search_ms": {
+    "embed_ms": 0,
+    "vector_ms": 3043,
+    "bm25_ms": 13,
+    "rerank_ms": 0
+   }
+  },
+  "timing": {
+   "retrieval_ms": 5329,
+   "rerank_ms": 0,
+   "generation_ms": 2171,
+   "total_ms": 7503
+  },
+  "usage": {
+   "input_tokens": 8945,
+   "output_tokens": 548
+  },
+  "error": null
+ },
+ "system": {
+  "pipeline_version": "1.1.0",
+  "llm_model": "claude-haiku-5-5",
+  "embedding_model": "BAAI/bge-m3",
+  "reranker": "bge-m3-dense-rescore (blend=0.5)",
+  "index_version": "lex-idx-2026-11-03-10157d-308675c",
+  "lex_snapshot_date": "2026-11-03"
+ },
+ "batch": {
+  "run_id": "eval-2026-11-20-r1",
+  "batch_id": "eval-2026-11-20-r1-b01",
+  "status": "completed",
+  "system": {
+   "pipeline_version": "1.1.0",
+   "llm_model": "claude-haiku-5-5",
+   "embedding_model": "BAAI/bge-m3",
+   "reranker": "bge-m3-dense-rescore (blend=0.5)",
+   "index_version": "lex-idx-2026-11-03-10157d-308675c",
+   "lex_snapshot_date": "2026-11-03"
+  },
+  "timing": {
+   "received_at": "2026-11-20T11:30:12+05:00",
+   "completed_at": "2026-11-20T11:30:33+05:00",
+   "total_ms": 21207
+  },
+  "summary": {
+   "total": 2,
+   "ok": 1,
+   "no_answer": 1,
+   "error": 0,
+   "timeout": 0
+  },
+  "results": [
+   {
+    "id": "q001",
+    "status": "ok",
+    "answer": "Chakana oldi-sotdi shartnomasiga ko'ra, tadbirkorlik bilan shug'ullanayotgan sotuvchi sotib oluvchiga shaxsiy yoki ro'zg'orga oid, tadbirkorlik bilan bog'liq bo'lmagan maqsadlarda ishlatiladigan tovarni topshirishni o'z zimmasiga oladi [1]. Bu shartnoma ommaviy hisoblanadi [1]. Oldi-sotdi shartnomasining umumiy shartlari esa tovar sotuvchidan sotib oluvchiga topshiriladi, sotib oluvchi uning haqini to'laydi, degan asosga tayanadi, va bu haqda Fuqarolik kodeksining 29-bobi, 424–432-moddalarida yozilgan [8][5].",
+    "answer_language": "uz-Latn",
+    "no_answer": false,
+    "confidence": 0.92,
+    "citations": [
+     {
+      "ref": 1,
+      "doc_id": "lex:-180552",
+      "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+      "doc_type": "kodeks",
+      "url": "https://lex.uz/uz/docs/-180552",
+      "article": "425-modda",
+      "part": "1-qism",
+      "edition_date": "2026-06-29",
+      "edition_date_source": "lex.uz",
+      "doc_status": "amalda",
+      "chunk_id": "lex:-180552#art-425#749754fa",
+      "quote": "Chakana oldi-sotdi shartnomasiga muvofiq tadbirkorlik faoliyati bilan shugʻullanayotgan sotuvchi sotib oluvchiga shaxsiy maqsadlarda, roʻzgʻorda yoki tadbirkorlik faoliyati bilan bogʻliq boʻlmagan boshqa maqsadlarda foydalaniladigan tovarni topshirish majburiyatini oladi."
+     },
+     {
+      "ref": 5,
+      "doc_id": "lex:-180552",
+      "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+      "doc_type": "kodeks",
+      "url": "https://lex.uz/uz/docs/-180552",
+      "article": "432-modda",
+      "part": "1-qism",
+      "edition_date": "2026-06-29",
+      "edition_date_source": "lex.uz",
+      "doc_status": "amalda",
+      "chunk_id": "lex:-180552#art-432#1566b23b",
+      "quote": "Agar qonunchilikda boshqacha tartib nazarda tutilgan boʻlmasa yoki u majburiyatning mohiyatidan kelib chiqmasa, sotib oluvchi tovar haqini chakana oldi-sotdi shartnomasi tuzilgan paytda sotuvchi tomonidan eʼlon qilingan bahoda toʻlashi lozim."
+     },
+     {
+      "ref": 8,
+      "doc_id": "lex:-180552",
+      "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+      "doc_type": "kodeks",
+      "url": "https://lex.uz/uz/docs/-180552",
+      "article": "424-modda",
+      "part": "1-qism",
+      "edition_date": "2026-06-29",
+      "edition_date_source": "lex.uz",
+      "doc_status": "amalda",
+      "chunk_id": "lex:-180552#art-424#6dc8b0d7",
+      "quote": "Oldi-sotdi shartnomasida sotuvchining sotib oluvchiga topshirilgan tovarga mulk huquqi tovar haqi toʻlangunga yoki boshqa holatlar yuz bergunga qadar saqlanishi nazarda tutilgan hollarda, agar qonun yoki shartnomada boshqacha tartib nazarda tutilgan boʻlmasa yoki u tovarning vazifasidan va uning xususiyatlaridan kelib chiqmasa, sotib oluvchi mulk huquqi oʻziga oʻtguncha tovarni oʻzgaga berishga yo"
+     }
+    ],
+    "contexts": [
+     {
+      "rank": 1,
+      "chunk_id": "lex:-180552#art-425#749754fa",
+      "doc_id": "lex:-180552",
+      "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+      "url": "https://lex.uz/uz/docs/-180552",
+      "article": "425-modda",
+      "text": "29-bob. Oldi-sotdi\n425-modda. Chakana oldi-sotdi shartnomasi\nChakana oldi-sotdi shartnomasiga muvofiq tadbirkorlik faoliyati bilan shugʻullanayotgan sotuvchi sotib oluvchiga shaxsiy maqsadlarda, roʻzgʻorda yoki tadbirkorlik faoliyati bilan bogʻliq boʻlmagan boshqa maqsadlarda foydalaniladigan tovarn …",
+      "retrieval_score": 1.0,
+      "rerank_score": 0.7288,
+      "used_in_answer": true
+     },
+     {
+      "rank": 2,
+      "chunk_id": "lex:-180552#art-428#9f59e68d",
+      "doc_id": "lex:-180552",
+      "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+      "url": "https://lex.uz/uz/docs/-180552",
+      "article": "428-modda",
+      "text": "29-bob. Oldi-sotdi\n428-modda. Tovarning sotib oluvchi tomonidan belgilangan muddatda qabul qilinishi sharti bilan sotish\nTaraflar sotib oluvchi tovarni shartnomada belgilangan muddatda qabul qilib olishi sharti bilan chakana oldi-sotdi shartnomasi tuzishlari mumkin, bu muddat mobaynida tovar boshqa  …",
+      "retrieval_score": 0.9856,
+      "rerank_score": 0.6538,
+      "used_in_answer": false
+     },
+     {
+      "rank": 3,
+      "chunk_id": "lex:-180552#art-431#fbff0ff7",
+      "doc_id": "lex:-180552",
+      "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+      "url": "https://lex.uz/uz/docs/-180552",
+      "article": "431-modda",
+      "text": "29-bob. Oldi-sotdi\n431-modda. Tovarni sotib oluvchiga yetkazib berish sharti bilan sotish\nChakana oldi-sotdi shartnomasi tovarni sotib oluvchiga yetkazib berish sharti bilan tuzilgan hollarda sotuvchi shartnomada belgilangan muddatda tovarni sotib oluvchi koʻrsatgan joyga, agar sotib oluvchi tovarni …",
+      "retrieval_score": 0.9717,
+      "rerank_score": 0.6532,
+      "used_in_answer": false
+     }
+    ],
+    "debug": {
+     "rewritten_query": "Oldi-sotdi shartnomasi va chakana oldi-sotdi shartnomasi nima?",
+     "queries": [
+      "Oldi-sotdi shartnomasi va chakana oldi-sotdi shartnomasi nima?"
+     ],
+     "retrieved_total": 46,
+     "raw_answer": null,
+     "as_of_date_applied": false,
+     "deterministic": true,
+     "seed": null,
+     "cache": [],
+     "rewrite_ms": 2090,
+     "search_ms": {
+      "embed_ms": 0,
+      "vector_ms": 3043,
+      "bm25_ms": 13,
+      "rerank_ms": 0
+     }
+    },
+    "timing": {
+     "retrieval_ms": 5329,
+     "rerank_ms": 0,
+     "generation_ms": 2171,
+     "total_ms": 7503
+    },
+    "usage": {
+     "input_tokens": 8945,
+     "output_tokens": 548
+    },
+    "error": null
+   },
+   {
+    "id": "q009",
+    "status": "no_answer",
+    "answer": "Bu haqda hujjatlarda ma'lumot topilmadi.",
+    "answer_language": "uz-Latn",
+    "no_answer": true,
+    "confidence": 0.76,
+    "citations": [],
+    "contexts": [
+     {
+      "rank": 1,
+      "chunk_id": "lex:-7230773#x#e88d3eea",
+      "doc_id": "lex:-7230773",
+      "doc_title": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori: Fizika-texnika va materialshunoslik sohalarida ilmiy faoliyatni yanada takomillashtirish chora-tadbirlari toʻgʻrisida (21.11.2024)",
+      "url": "https://lex.uz/uz/docs/-7230773",
+      "article": null,
+      "text": "“Katta Quyosh qurilmasi” noyob ilmiy obyekti negizida yangi materiallar sintezi boʻyicha xalqaro ilmiy xab tashkil etish. 2025-yil dekabr Xalqaro hamkorlar mablagʻlari Fanlar akademiyasi, Materialshunoslik instituti, Fizika-texnika instituti 17. Materialshunoslik institutini “Kam karbonli texnologiy …",
+      "retrieval_score": 0.5997,
+      "rerank_score": 0.4475,
+      "used_in_answer": false
+     },
+     {
+      "rank": 2,
+      "chunk_id": "lex:-7010851#x#60d769e2",
+      "doc_id": "lex:-7010851",
+      "doc_title": "Oʻzbekiston Respublikasi Prezidentining qarori: “Qoʻqon” erkin iqtisodiy zonasining hududini kengaytirish chora-tadbirlari toʻgʻrisida (10.07.2024)",
+      "url": "https://lex.uz/uz/docs/-7010851",
+      "article": null,
+      "text": "Gʻarb tomondan 17-nuqta 71°54'51,007''V 40°18'7,512''S 27. Shimol tomondan 18-nuqta 71°55'2,194''V 40°18'8,207''S 19-nuqta 71°55'2,496''V 40°18'8,124''S 20-nuqta 71°55'6,978''V 40°18'8,148''S 28. Sharq tomondan 21-nuqta 71°55'8,02''V 40°17'59,065''S 29. Janub tomondan 22-nuqta 71°55'33,143''V 40°17' …",
+      "retrieval_score": 0.4534,
+      "rerank_score": 0.4534,
+      "used_in_answer": false
+     },
+     {
+      "rank": 3,
+      "chunk_id": "lex:-6420310#x#432d0d41",
+      "doc_id": "lex:-6420310",
+      "doc_title": "Oʻzbekiston Respublikasi Prezidentining Qarori: Gidroenergetika sohasini yanada isloh qilish chora-tadbirlari toʻgʻrisida (30.03.2023)",
+      "url": "https://lex.uz/uz/docs/-6420310",
+      "article": null,
+      "text": "Porloq Yulduz massivi “Xomidjon Dilshod Umrixon” fermer xoʻjaligi 1902k 5,19 5,14 0,05 68,4 11. Porloq Yulduz massivi Tuman hokimligi zaxirasi 1919k 0,06 0,06 12. Porloq Yulduz massivi Dehqon xoʻjaliklari 1858k, 1919k 4,14 4,14 71,3 13. Porloq Yulduz massivi “Agro-Pilla” MCHJ 1840k, 1841k 1,67 1,61  …",
+      "retrieval_score": 0.4287,
+      "rerank_score": 0.4379,
+      "used_in_answer": false
+     }
+    ],
+    "debug": {
+     "rewritten_query": "Quyosh tizimidagi eng katta sayyora qaysi? | Quyosh tizimining eng katta sayyorasi Yupiter hisoblanadi.",
+     "queries": [
+      "Quyosh tizimidagi eng katta sayyora qaysi?",
+      "Quyosh tizimining eng katta sayyorasi Yupiter hisoblanadi."
+     ],
+     "retrieved_total": 88,
+     "raw_answer": null,
+     "as_of_date_applied": false,
+     "deterministic": true,
+     "seed": null,
+     "cache": [],
+     "rewrite_ms": 864,
+     "search_ms": {
+      "embed_ms": 805,
+      "vector_ms": 1751,
+      "bm25_ms": 11,
+      "rerank_ms": 0
+     }
+    },
+    "timing": {
+     "retrieval_ms": 3601,
+     "rerank_ms": 0,
+     "generation_ms": 869,
+     "total_ms": 4472
+    },
+    "usage": {
+     "input_tokens": 11025,
+     "output_tokens": 90
+    },
+    "error": null
+   }
+  ]
+ },
+ "query": {
+  "system": {
+   "pipeline_version": "1.1.0",
+   "llm_model": "claude-haiku-5-5",
+   "embedding_model": "BAAI/bge-m3",
+   "reranker": "bge-m3-dense-rescore (blend=0.5)",
+   "index_version": "lex-idx-2026-11-03-10157d-308675c",
+   "lex_snapshot_date": "2026-11-03"
+  },
+  "result": {
+   "id": "q001",
+   "status": "ok",
+   "answer": "Chakana oldi-sotdi shartnomasiga ko'ra, tadbirkorlik bilan shug'ullanayotgan sotuvchi sotib oluvchiga shaxsiy yoki ro'zg'orga oid, tadbirkorlik bilan bog'liq bo'lmagan maqsadlarda ishlatiladigan tovarni topshirishni o'z zimmasiga oladi [1]. Bu shartnoma ommaviy hisoblanadi [1]. Oldi-sotdi shartnomasining umumiy shartlari esa tovar sotuvchidan sotib oluvchiga topshiriladi, sotib oluvchi uning haqini to'laydi, degan asosga tayanadi, va bu haqda Fuqarolik kodeksining 29-bobi, 424–432-moddalarida yozilgan [8][5].",
+   "answer_language": "uz-Latn",
+   "no_answer": false,
+   "confidence": 0.92,
+   "citations": [
+    {
+     "ref": 1,
+     "doc_id": "lex:-180552",
+     "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+     "doc_type": "kodeks",
+     "url": "https://lex.uz/uz/docs/-180552",
+     "article": "425-modda",
+     "part": "1-qism",
+     "edition_date": "2026-06-29",
+     "edition_date_source": "lex.uz",
+     "doc_status": "amalda",
+     "chunk_id": "lex:-180552#art-425#749754fa",
+     "quote": "Chakana oldi-sotdi shartnomasiga muvofiq tadbirkorlik faoliyati bilan shugʻullanayotgan sotuvchi sotib oluvchiga shaxsiy maqsadlarda, roʻzgʻorda yoki tadbirkorlik faoliyati bilan bogʻliq boʻlmagan boshqa maqsadlarda foydalaniladigan tovarni topshirish majburiyatini oladi."
+    },
+    {
+     "ref": 5,
+     "doc_id": "lex:-180552",
+     "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+     "doc_type": "kodeks",
+     "url": "https://lex.uz/uz/docs/-180552",
+     "article": "432-modda",
+     "part": "1-qism",
+     "edition_date": "2026-06-29",
+     "edition_date_source": "lex.uz",
+     "doc_status": "amalda",
+     "chunk_id": "lex:-180552#art-432#1566b23b",
+     "quote": "Agar qonunchilikda boshqacha tartib nazarda tutilgan boʻlmasa yoki u majburiyatning mohiyatidan kelib chiqmasa, sotib oluvchi tovar haqini chakana oldi-sotdi shartnomasi tuzilgan paytda sotuvchi tomonidan eʼlon qilingan bahoda toʻlashi lozim."
+    },
+    {
+     "ref": 8,
+     "doc_id": "lex:-180552",
+     "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+     "doc_type": "kodeks",
+     "url": "https://lex.uz/uz/docs/-180552",
+     "article": "424-modda",
+     "part": "1-qism",
+     "edition_date": "2026-06-29",
+     "edition_date_source": "lex.uz",
+     "doc_status": "amalda",
+     "chunk_id": "lex:-180552#art-424#6dc8b0d7",
+     "quote": "Oldi-sotdi shartnomasida sotuvchining sotib oluvchiga topshirilgan tovarga mulk huquqi tovar haqi toʻlangunga yoki boshqa holatlar yuz bergunga qadar saqlanishi nazarda tutilgan hollarda, agar qonun yoki shartnomada boshqacha tartib nazarda tutilgan boʻlmasa yoki u tovarning vazifasidan va uning xususiyatlaridan kelib chiqmasa, sotib oluvchi mulk huquqi oʻziga oʻtguncha tovarni oʻzgaga berishga yo"
+    }
+   ],
+   "contexts": [
+    {
+     "rank": 1,
+     "chunk_id": "lex:-180552#art-425#749754fa",
+     "doc_id": "lex:-180552",
+     "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+     "url": "https://lex.uz/uz/docs/-180552",
+     "article": "425-modda",
+     "text": "29-bob. Oldi-sotdi\n425-modda. Chakana oldi-sotdi shartnomasi\nChakana oldi-sotdi shartnomasiga muvofiq tadbirkorlik faoliyati bilan shugʻullanayotgan sotuvchi sotib oluvchiga shaxsiy maqsadlarda, roʻzgʻorda yoki tadbirkorlik faoliyati bilan bogʻliq boʻlmagan boshqa maqsadlarda foydalaniladigan tovarn …",
+     "retrieval_score": 1.0,
+     "rerank_score": 0.7288,
+     "used_in_answer": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "lex:-180552#art-428#9f59e68d",
+     "doc_id": "lex:-180552",
+     "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+     "url": "https://lex.uz/uz/docs/-180552",
+     "article": "428-modda",
+     "text": "29-bob. Oldi-sotdi\n428-modda. Tovarning sotib oluvchi tomonidan belgilangan muddatda qabul qilinishi sharti bilan sotish\nTaraflar sotib oluvchi tovarni shartnomada belgilangan muddatda qabul qilib olishi sharti bilan chakana oldi-sotdi shartnomasi tuzishlari mumkin, bu muddat mobaynida tovar boshqa  …",
+     "retrieval_score": 0.9856,
+     "rerank_score": 0.6538,
+     "used_in_answer": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "lex:-180552#art-431#fbff0ff7",
+     "doc_id": "lex:-180552",
+     "doc_title": "Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+     "url": "https://lex.uz/uz/docs/-180552",
+     "article": "431-modda",
+     "text": "29-bob. Oldi-sotdi\n431-modda. Tovarni sotib oluvchiga yetkazib berish sharti bilan sotish\nChakana oldi-sotdi shartnomasi tovarni sotib oluvchiga yetkazib berish sharti bilan tuzilgan hollarda sotuvchi shartnomada belgilangan muddatda tovarni sotib oluvchi koʻrsatgan joyga, agar sotib oluvchi tovarni …",
+     "retrieval_score": 0.9717,
+     "rerank_score": 0.6532,
+     "used_in_answer": false
+    }
+   ],
+   "debug": {
+    "rewritten_query": "Oldi-sotdi shartnomasi va chakana oldi-sotdi shartnomasi nima?",
+    "queries": [
+     "Oldi-sotdi shartnomasi va chakana oldi-sotdi shartnomasi nima?"
+    ],
+    "retrieved_total": 46,
+    "raw_answer": null,
+    "as_of_date_applied": false,
+    "deterministic": true,
+    "seed": null,
+    "cache": [],
+    "rewrite_ms": 2090,
+    "search_ms": {
+     "embed_ms": 0,
+     "vector_ms": 3043,
+     "bm25_ms": 13,
+     "rerank_ms": 0
+    }
+   },
+   "timing": {
+    "retrieval_ms": 5329,
+    "rerank_ms": 0,
+    "generation_ms": 2171,
+    "total_ms": 7503
+   },
+   "usage": {
+    "input_tokens": 8945,
+    "output_tokens": 548
+   },
+   "error": null
+  }
+ },
+ "meta": {
+  "system": {
+   "pipeline_version": "1.1.0",
+   "llm_model": "claude-haiku-5-5",
+   "embedding_model": "BAAI/bge-m3",
+   "reranker": "bge-m3-dense-rescore (blend=0.5)",
+   "index_version": "lex-idx-2026-11-03-10157d-308675c",
+   "lex_snapshot_date": "2026-11-03"
+  },
+  "limits": {
+   "max_items_per_batch": 10,
+   "sync_timeout_seconds": 90,
+   "rate_limit_batches_per_minute": 10,
+   "questions_per_day": 300,
+   "batch_retention_days": 30,
+   "key_type": "public"
+  },
+  "capabilities": {
+   "temperature": true,
+   "seed": true,
+   "as_of_date": true,
+   "idempotent_batch_id": true,
+   "async_mode": true,
+   "languages": [
+    "ru",
+    "uz-Cyrl",
+    "uz-Latn"
+   ],
+   "reranker": "bge-m3-dense-rescore (blend=0.5)"
+  },
+  "notes": {
+   "determinism": "temperature=0 (standart) da qayta yozilgan so'rov va javob indeks versiyasi, savol, javob tili va seed bo'yicha saqlanadi: bir xil savol bir xil indeksda bir xil manba va javobni qaytaradi. Boshqa seed — yangi generatsiya; temperature>0 — keshsiz.",
+   "chunking": "Modda bo'yicha: har modda alohida bo'lak (uzun moddalar bir nechta bo'lak, boshlanishi modda sarlavhasi).",
+   "documents": "Faqat lex.uz dagi amaldagi hujjatlar indekslangan; kuchini yo'qotganlari olinmagan.",
+   "edition_date": "lex.uz dagi shu hujjat tahrirlari ichidan snapshot sanasigacha bo'lgan eng so'nggisi (edition_date_source=lex.uz); vaqtincha olinmasa — snapshot sanasi (edition_date_source=snapshot).",
+   "part": "Modda qismi: ro'yxat bandi bo'lmagan paragraf tartib raqami (iqtibos joylashgan qism).",
+   "as_of_date": "Shu sanadan keyin qabul qilingan hujjatlar qidiruvdan chiqariladi; matn — snapshotdagi amaldagi tahrir.",
+   "chunk_id": "doc_id + modda raqami + bo'lak matni xeshi: matn o'zgarmasa barqaror.",
+   "scores": "retrieval_score — RRF (vektor + BM25), 0..1; rerank_score — bge-m3 kosinus o'xshashligi (0..1); tartib — ikkalasining aralashmasi.",
+   "confidence": "0..1: manba mosligi, gaplarning manbaga bog'langanligi va keltirilgan bo'lak o'rni asosida.",
+   "contexts": "Kamida options.top_k ta; javobda keltirilgan bo'lak top_k dan keyinda bo'lsa, u ham qo'shiladi."
+  }
+ }
+}

@@ -11,10 +11,11 @@ import anthropic
 from fastapi import Depends, FastAPI, File, Header, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
+from starlette.middleware.cors import CORSMiddleware
 from openai import AuthenticationError, RateLimitError
 from pydantic import BaseModel, Field
 
-from . import accounts, admin, embeddings, limits, llm, rerank, retrieval, v1, vectorstore
+from . import accounts, admin, embeddings, lexmeta, limits, llm, rerank, retrieval, v1, v1_docs, vectorstore
 from .chunking import Chunk, make_chunks, split_heading
 from .config import settings
 from .loaders import SUPPORTED_EXTENSIONS, LoadedDocument, fetch_many_lex, load_file
@@ -28,22 +29,46 @@ async def lifespan(_: FastAPI):
     embeddings.warm_up()  # birinchi so'rov sekin bo'lmasligi uchun modellarni oldindan yuklaymiz
     rerank.warm_up()
     threading.Thread(target=retrieval.warm_up, daemon=True).start()  # server shu orada so'rov qabul qilaveradi
+    if settings.lexmeta_prefetch:  # citations[].edition_date uchun lex.uz tahrir sanalari fonda, asta-sekin yig'iladi
+        threading.Thread(target=lambda: lexmeta.background_fill(vectorstore.list_documents()), daemon=True,
+                         name="lexmeta-fill").start()
     yield
 
 
+class PublicApiCors:
+    """/v1 API va uning sxemasi boshqa saytlardan (brauzer JS) ham chaqirilsin: faqat shu yo'llar uchun CORS.
+    Cookie yuborilmaydi (allow_credentials=False), shuning uchun chat va admin sessiyalariga ta'sir qilmaydi."""
+
+    def __init__(self, app):
+        self.app = app
+        self.cors = CORSMiddleware(app, allow_origins=["*"], allow_methods=["GET", "POST", "OPTIONS"],
+                                   allow_headers=["Authorization", "Content-Type"], expose_headers=["Retry-After"],
+                                   max_age=86400)
+
+    async def __call__(self, scope, receive, send):
+        path = scope.get("path", "")
+        if scope["type"] == "http" and (path.startswith("/v1/") or path == "/openapi.json"):
+            await self.cors(scope, receive, send)
+        else:
+            await self.app(scope, receive, send)
+
+
 PUBLIC = bool(settings.admin_token)  # internetga chiqarilgan rejim
-# Ommaviy rejimda Swagger (/docs) yopiq: u yerdan hujjat yuklash/o'chirish endpointlari ko'rinadi
+# FastAPI'ning o'z /docs va /openapi.json lari yopiq: ularda hujjat yuklash/o'chirish endpointlari ko'rinardi.
+# Ochiq /docs faqat /v1 baholash API'sini ko'rsatadi (v1_docs); to'liq sxema admin panelda
 app = FastAPI(
     title="RAG tizimi",
     version="1.0",
     lifespan=lifespan,
-    docs_url=None if PUBLIC else "/docs",
+    docs_url=None,
     redoc_url=None,
-    openapi_url=None if PUBLIC else "/openapi.json",
+    openapi_url=None,
 )
+app.add_middleware(PublicApiCors)
 app.include_router(accounts.router)
 app.include_router(admin.router)
 app.include_router(v1.router)
+v1_docs.install(app)
 
 
 def require_admin(x_admin_token: str | None = Header(default=None)) -> None:
@@ -212,7 +237,8 @@ app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 @app.get("/health", tags=["Tizim"])
 def health():
     # uploads: sahifadagi "Fayl" tugmasi ko'rinsinmi (ommaviy rejimda bazaga faqat administrator yuklaydi)
-    return {"status": "ok", "llm_model": settings.llm_model, "embed_model": settings.embed_model, "uploads": not PUBLIC}
+    return {"status": "ok", "llm_model": settings.llm_model, "embed_model": settings.embed_model, "uploads": not PUBLIC,
+            "login_required": settings.chat_requires_login}
 
 
 @app.post("/ingest/files", dependencies=[Depends(require_admin)], tags=["Hujjatlar bazasi"])

@@ -885,7 +885,7 @@ if (document.fonts) document.fonts.ready.then(autosize);
 q.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('#form').requestSubmit(); } });
 $('#form').addEventListener('submit', e => {
   e.preventDefault(); const v = q.value.trim(); if (!v || busy) return;
-  if (!user) { askLogin(v); return; }  // savol matni maydonda qoladi
+  if (!user && loginRequired) { askLogin(v); return; }  // savol matni maydonda qoladi
   if (user.approved === false) { recheckApproval(v); return; }  // ruxsat kutilmoqda: savol maydonda qoladi
   q.value = ''; autosize(); run(v);
 });
@@ -900,6 +900,7 @@ $('#recheck').onclick = () => recheckApproval();
 addEventListener('focus', () => { if (user && user.approved === false) recheckApproval(); });
 // Savol berish faqat tizimga kirganlarga: savol eslab qolinadi va kirgandan so'ng o'zi yuboriladi
 let pendingQ = null;
+let loginRequired = false;  // server /health dan: false bo'lsa mehmon ham ro'yxatdan o'tmasdan savol beradi
 function askLogin(v) { pendingQ = v; openAuth('up', 'Savol berish uchun avval ro‘yxatdan o‘ting yoki kiring. Savolingiz shundan so‘ng o‘zi yuboriladi.'); }
 deepBtn.onclick = () => deepBtn.setAttribute('aria-pressed', deepBtn.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
 docSel.onchange = () => docSel.classList.toggle('on', !!docSel.value);
@@ -916,7 +917,7 @@ $('#file').onchange = e => {
 $('#fdel').onclick = () => setFile(null);
 document.addEventListener('click', e => {
   const p = e.target.closest('[data-q]');
-  if (p && !busy) { closePanels(); if (!user) askLogin(p.dataset.q); else if (user.approved === false) recheckApproval(p.dataset.q); else run(p.dataset.q); }
+  if (p && !busy) { closePanels(); if (!user && loginRequired) askLogin(p.dataset.q); else if (user && user.approved === false) recheckApproval(p.dataset.q); else run(p.dataset.q); }
   const a = e.target.closest('[data-auth]'); if (a) openAuth(a.dataset.auth);
 });
 
@@ -1373,7 +1374,7 @@ async function loadDocs() {
 }
 async function loadHealth() {
   try {
-    const h = await api('/health'); $('#model').textContent = h.llm_model.replace(/^.*\//, ''); $('#status').classList.remove('off');
+    const h = await api('/health'); loginRequired = h.login_required === true; $('#model').textContent = h.llm_model.replace(/^.*\//, ''); $('#status').classList.remove('off');
     $('#attach').hidden = h.uploads === false;  // saytda (qonunnoma.uz) bazaga faqat administrator hujjat qo'shadi
   }
   catch (e) { $('#model').textContent = 'Server bilan aloqa yo‘q'; $('#status').classList.add('off'); }

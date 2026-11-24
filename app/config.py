@@ -33,8 +33,8 @@ class Settings(BaseSettings):
     # Bitta foydalanuvchi (yoki mehmon uchun IP) bo'yicha chat limiti — Groq tokenlari bir kishiga tugab qolmasin
     chat_per_minute: int = 5
     chat_per_day: int = 40
-    # Savol berish faqat tizimga kirganlarga (mehmon — avval kirish/ro'yxatdan o'tish)
-    chat_requires_login: bool = True
+    # True — savol berish faqat tizimga kirganlarga; False (standart) — mehmon ham ro'yxatdan o'tmasdan so'raydi (IP limiti bilan)
+    chat_requires_login: bool = False
 
     # Google orqali kirish: Google Cloud Console → OAuth client ID (Web), origin — https://qonunnoma.uz
     google_client_id: str = ""
@@ -70,6 +70,19 @@ class Settings(BaseSettings):
     # Tashqi baholash API (/v1): Bearer kalitlar (vergul bilan; bo'sh — /v1 yopiq) va lex.uz ma'lumoti olingan sana
     eval_api_keys: str = ""
     lex_snapshot_date: str = "2026-11-03"
+    # Hammaga ochiq kalit: /docs da ko'rsatiladi va Swagger'da avtomatik qo'yiladi (bo'sh — ochiq kirish o'chiq).
+    # Ochiq kalit bilan limit IP bo'yicha: daqiqasiga shuncha batch va kuniga shuncha savol (LLM xarajati cheklansin)
+    public_api_key: str = "qonunnoma-public"
+    public_batches_per_minute: int = 10
+    public_questions_per_day: int = 300
+    # Cross-encoder o'chiq bo'lsa (CPU server), nomzodlar bge-m3 vektor o'xshashligi bilan qayta baholanadi:
+    # yakuniy tartib = (1 - blend) * RRF + blend * kosinus (ikkalasi ham 0..1 ga keltirilgan); 0 — tartib o'zgarmaydi
+    dense_rerank: bool = True
+    dense_rerank_blend: float = 0.3
+    # lex.uz dan hujjatlarning tahrir sanasi va holatini fonda yig'ish (citations[].edition_date, doc_status)
+    lexmeta_prefetch: bool = True
+    # Vektorlar xotirada float32: har so'rovda float16 -> float32 o'girish (~1 s) yo'qoladi, evaziga +~0.6 GB xotira
+    vectors_float32: bool = True
 
     data_dir: Path = ROOT / "data"
     lex_delay_seconds: float = 1.0

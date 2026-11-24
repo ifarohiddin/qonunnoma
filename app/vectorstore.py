@@ -28,6 +28,8 @@ class Hit:
     url: str | None
     locator: str | None
     score: float  # qidiruv bali (reranker yoki RRF; faqat tartiblash uchun)
+    retrieval_score: float | None = None  # 1-bosqich: RRF (vektor + BM25), 0..1 ga keltirilgan
+    rerank_score: float | None = None  # 2-bosqich: reranker bali
 
 
 def replace_document(

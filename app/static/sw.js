@@ -1,6 +1,6 @@
 /* Qonunnoma service worker: ilovani bosh ekranga o'rnatish va tez ochish uchun.
    Savol-javob, kirish va boshqa API so'rovlari HECH QACHON keshlanmaydi. */
-const CACHE = 'qonunnoma-v1';
+const CACHE = 'qonunnoma-v2-reconnect';
 const SHELL = ['/app', '/static/logo.svg', '/static/icon-192.png', '/static/icon-512.png', '/static/apple-touch-icon.png'];
 const API = /^\/(auth|chat|me|admin|v1|ingest|documents|search|ask|health|feedback|openapi)(\/|$)/;
 
@@ -22,7 +22,7 @@ self.addEventListener('fetch', e => {
   if (url.origin !== location.origin || API.test(url.pathname)) return;
 
   if (req.mode === 'navigate') {
-    // Sahifa: avval tarmoq (yangilangan nusxa), internet yo'q bo'lsa — keshdagi
+    // Sahifa: avval tarmoq (yangilangan nusxa), internet yo'q bo'lsa â€” keshdagi
     e.respondWith(
       fetch(req).then(res => {
         if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
